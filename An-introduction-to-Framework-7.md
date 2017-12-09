@@ -18,6 +18,7 @@ Framework 7 provides ready to use UI elements and widgets like modals, popup and
 
 3.	### IOS specific:
 It is an IOS specific framework as it provides IOS like UI interaction (it also provide swipe back feature). It was originally built for IOS users later adopted for android. 
+
 4.	**Material Theme :**
 Its material theme is quite classic as it is built upon Google material design specification to bring pixel perfect design. 
 	
