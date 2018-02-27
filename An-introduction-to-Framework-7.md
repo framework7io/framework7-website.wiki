@@ -1,10 +1,9 @@
+# Getting Started with [Framework 7](https://framework7.io/) 
+Framework 7 is a _free and open source framework_. Framework 7 is a **mobile HTML framework** which can be used to develop mobile or web applications with the feel of android or IOS. It gives you freedom to create mobile applications for android and IOS by using HTML, CSS and JavaScript in combination. It is provided by iDangero.us which is **authored by Vladimir Kharlampidi**.
 
-Getting Started with
-[Framework7 tutorial](https://www.javatpoint.com/framework7-tutorial) is a _free and open source framework_. Framework 7 is a **mobile html framework** which can be used to develop mobile or web applications with the feel of android or IOS. It gives you freedom to create mobile applications for android and IOS by using Html, CSS and JavaScript in combination. It is provided by iDangero.us which is **authored by Vladimir Kharlampidi**.
+## History of Framework7
 
-[History of Framework7](https://www.javatpoint.com/what-is-framework7)
-
-The history of framework 7 is not very older. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
+The history of framework 7 is not very old. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
 
 ## Features of Framework7:
 	Framework 7 has following features:
@@ -43,8 +42,8 @@ The main advantages of framework 7 are:
 
 ## Framework7 Disadvantages:
 Well, finding disadvantages in a well formed framework like framework 7 is not a very easy task but you can find some like followings:
-1.	Framework 7 was built around the Apple environment that’s why themes might didn’t look well on android devices. 
-2.	It doesn’t support platforms other then IOS and android. 
+1.	Framework 7 was built around the Apple environment that’s why themes might didn’t look well on android devices. Within v2 the **material** theme has bee much improved.
+2.	There are only two themes; IOS and android. But framework 7 still runs in *most* browsers (Excluding IE).
 
 
 
