@@ -45,7 +45,6 @@ The main advantages of framework 7 are:
 Well, finding disadvantages in a well formed framework like framework 7 is not a very easy task but you can find some like followings:
 1.	Framework 7 was built around the Apple environment that’s why themes might didn’t look well on android devices. 
 2.	It doesn’t support platforms other then IOS and android. 
-3.	The support forums are a bit difficult to use. 
 
 
 
