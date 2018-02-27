@@ -4,7 +4,7 @@ Getting Started with
 
 [History of Framework7](https://www.javatpoint.com/what-is-framework7)
 
-The history of framework 7 is not very older. Its first version was released in 2014. The latest version i.e. 1.4.2 was released in November 2016. 
+The history of framework 7 is not very older. Its first version was released in 2014. The latest version i.e. 2.0.10 was released in February 2018.
 
 ## Features of Framework7:
 	Framework 7 has following features:
